@@ -4,3 +4,5 @@ currently i am in apmosys as a software engineer
 this is a good start for me
 this is a good place for freshers
 
+as soon as possible i have to learn git
+git is most important for devsecops
